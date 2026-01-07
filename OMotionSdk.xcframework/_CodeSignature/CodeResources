@@ -14,11 +14,11 @@
 		</data>
 		<key>ios-arm64/OMotionSdk.framework/Info.plist</key>
 		<data>
-		a4b69nW2gHUIlujCb48wx6OP9oE=
+		iCAAphN5wIXmYXNOPQnavD/Mw0s=
 		</data>
 		<key>ios-arm64/OMotionSdk.framework/Modules/OMotionSdk.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		Lr9pGG6ieyT78C31Ad18Jz13OSs=
+		oBvlK670jKZue/Np9oBdljQRp3Y=
 		</data>
 		<key>ios-arm64/OMotionSdk.framework/Modules/OMotionSdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>ios-arm64/OMotionSdk.framework/OMotionSdk</key>
 		<data>
-		rZ4U/Xp97rq47X0AAcfhRxhv03c=
+		med9cFDjM07pSnOz6Uyv4OOaRCM=
 		</data>
 		<key>ios-arm64/OMotionSdk.framework/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>ios-arm64/OMotionSdk.framework/_CodeSignature/CodeResources</key>
 		<data>
-		wd8oZDlrZ2aSbYHpKb1j0y3LBzE=
+		29Vp8OlF4EHbbD46ZrTmYWaVAbc=
 		</data>
 		<key>ios-arm64/dSYMs/OMotionSdk.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -54,11 +54,11 @@
 		</data>
 		<key>ios-arm64/dSYMs/OMotionSdk.framework.dSYM/Contents/Resources/DWARF/OMotionSdk</key>
 		<data>
-		ku30erKdNFrxmuk5P8ebAzFUBbo=
+		8yts9zVP/nRk7gF9/Z/r+SCu0RQ=
 		</data>
 		<key>ios-arm64/dSYMs/OMotionSdk.framework.dSYM/Contents/Resources/Relocations/aarch64/OMotionSdk.yml</key>
 		<data>
-		oM7nienTLs9V27+JxlUixo7Dk8M=
+		bAvjVKu3B9jsKJh6nu/Dgalob3A=
 		</data>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/Headers/OMotionSdk-Swift.h</key>
 		<data>
@@ -70,11 +70,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/Info.plist</key>
 		<data>
-		5DJhhvSeXKlRs+aUumHeJto/nzI=
+		ai1NbXaF+VZOaUX1WKBQdVh3zi4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Lr9pGG6ieyT78C31Ad18Jz13OSs=
+		oBvlK670jKZue/Np9oBdljQRp3Y=
 		</data>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -90,7 +90,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Lr9pGG6ieyT78C31Ad18Jz13OSs=
+		oBvlK670jKZue/Np9oBdljQRp3Y=
 		</data>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -110,7 +110,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/OMotionSdk</key>
 		<data>
-		Ye3Kl2eraRq/Nm7j8mbrWliWTTg=
+		Y6OOdtlV5rZrIuHr5JI9F9N7vV4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -118,7 +118,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/_CodeSignature/CodeResources</key>
 		<data>
-		O1uA/CqcZXzGH3bGqzrgEHVaO6g=
+		GH1/5A4Y7kyZPJcYo5Rx6CnpoX4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/OMotionSdk.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -126,15 +126,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/OMotionSdk.framework.dSYM/Contents/Resources/DWARF/OMotionSdk</key>
 		<data>
-		c9kBo7pt9MJ9QNE7Ynuzxd79aNw=
+		6UhWlwMV/JkbmJVJSC1gRDgiUus=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/OMotionSdk.framework.dSYM/Contents/Resources/Relocations/aarch64/OMotionSdk.yml</key>
 		<data>
-		JYZgw27x23jaNXK5GNhi4Jco2vY=
+		XO4nwodfPDXlOWUEm62p8odrJIA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/OMotionSdk.framework.dSYM/Contents/Resources/Relocations/x86_64/OMotionSdk.yml</key>
 		<data>
-		nEwM02s8TowuCchsE3FfwYhpUvQ=
+		UD0KbzETuazO+wuXA9jjtuCth/I=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -165,22 +165,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			a4b69nW2gHUIlujCb48wx6OP9oE=
+			iCAAphN5wIXmYXNOPQnavD/Mw0s=
 			</data>
 			<key>hash2</key>
 			<data>
-			Cz9olK5xgAfBvOzgV96SVFhLht0E2BlHZyx9lvOrS8M=
+			UL+OS097naJuDxGJKptgwP3BRhyHIB+OlWRa9PP6UXs=
 			</data>
 		</dict>
 		<key>ios-arm64/OMotionSdk.framework/Modules/OMotionSdk.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			Lr9pGG6ieyT78C31Ad18Jz13OSs=
+			oBvlK670jKZue/Np9oBdljQRp3Y=
 			</data>
 			<key>hash2</key>
 			<data>
-			v9fspyKvshNI3Le1FJYfJyClprWZR8TRVf9i2UpAVz4=
+			G7xv9wPQU3jsQj0sKHpIpUobYHyl+t3Jen9EoF6uArE=
 			</data>
 		</dict>
 		<key>ios-arm64/OMotionSdk.framework/Modules/OMotionSdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -231,11 +231,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			rZ4U/Xp97rq47X0AAcfhRxhv03c=
+			med9cFDjM07pSnOz6Uyv4OOaRCM=
 			</data>
 			<key>hash2</key>
 			<data>
-			mro66HC+uptmHET+CG8FLE4m7mCmsROmKDVe9zlVt+4=
+			3MCpXGI3FaEN7MYH+3IOBuwgJtw355a9eJmRQKIbMnU=
 			</data>
 		</dict>
 		<key>ios-arm64/OMotionSdk.framework/PrivacyInfo.xcprivacy</key>
@@ -253,11 +253,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			wd8oZDlrZ2aSbYHpKb1j0y3LBzE=
+			29Vp8OlF4EHbbD46ZrTmYWaVAbc=
 			</data>
 			<key>hash2</key>
 			<data>
-			GhO3cQsWLRemRkdbrl3Z2Pqfe/+oOon6O1c2OxEhdVU=
+			l4d2ODlh0Y+ZrjSlfuGNml8HG1CUu/kHXK1swbzc4Js=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/OMotionSdk.framework.dSYM/Contents/Info.plist</key>
@@ -275,22 +275,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ku30erKdNFrxmuk5P8ebAzFUBbo=
+			8yts9zVP/nRk7gF9/Z/r+SCu0RQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			/tJT8zIM76wKdwX0MGrhF1/JKnT5ChWQ084vd19r41w=
+			ZrH8Vu94DcjGfw1fH3K+nyr+SBv4bAQ/yPNkBjQ77Ns=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/OMotionSdk.framework.dSYM/Contents/Resources/Relocations/aarch64/OMotionSdk.yml</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			oM7nienTLs9V27+JxlUixo7Dk8M=
+			bAvjVKu3B9jsKJh6nu/Dgalob3A=
 			</data>
 			<key>hash2</key>
 			<data>
-			djucZ7rc6ERvhY7M1H9gx6jDpv4ZAv7D2kK8ZDVs/Rw=
+			5gyXF6ch4atRlyQxeYPPH3Nt657q5xk/1NVu4kaLazE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/Headers/OMotionSdk-Swift.h</key>
@@ -319,22 +319,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			5DJhhvSeXKlRs+aUumHeJto/nzI=
+			ai1NbXaF+VZOaUX1WKBQdVh3zi4=
 			</data>
 			<key>hash2</key>
 			<data>
-			B5RP/0j9ZHrXZN46SO6MaZsTpJpg1o2YrYtPv51KGG8=
+			IBVNVnthJ0LVgMPFqOluULFgIXm6TIbTdMW7ujtn0as=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			Lr9pGG6ieyT78C31Ad18Jz13OSs=
+			oBvlK670jKZue/Np9oBdljQRp3Y=
 			</data>
 			<key>hash2</key>
 			<data>
-			v9fspyKvshNI3Le1FJYfJyClprWZR8TRVf9i2UpAVz4=
+			G7xv9wPQU3jsQj0sKHpIpUobYHyl+t3Jen9EoF6uArE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -374,11 +374,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Lr9pGG6ieyT78C31Ad18Jz13OSs=
+			oBvlK670jKZue/Np9oBdljQRp3Y=
 			</data>
 			<key>hash2</key>
 			<data>
-			v9fspyKvshNI3Le1FJYfJyClprWZR8TRVf9i2UpAVz4=
+			G7xv9wPQU3jsQj0sKHpIpUobYHyl+t3Jen9EoF6uArE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -429,11 +429,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Ye3Kl2eraRq/Nm7j8mbrWliWTTg=
+			Y6OOdtlV5rZrIuHr5JI9F9N7vV4=
 			</data>
 			<key>hash2</key>
 			<data>
-			nVn8Cqf7TDGTZYVXkknQqVj6Apwe7VTDHb4qMpHPBIk=
+			maqvmosuhufCSGFjuZZ3k16s8y3ZyxI5O+qX6LDC//U=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OMotionSdk.framework/PrivacyInfo.xcprivacy</key>
@@ -451,11 +451,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			O1uA/CqcZXzGH3bGqzrgEHVaO6g=
+			GH1/5A4Y7kyZPJcYo5Rx6CnpoX4=
 			</data>
 			<key>hash2</key>
 			<data>
-			dQolQNxbJOIGQc3YYSc4I6WMvEY3ntVH67x4Qy58gPo=
+			O/OzzbXmg5kUcf1QLHpOP1vSeF4MNvusReN4wZ98Nrg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/OMotionSdk.framework.dSYM/Contents/Info.plist</key>
@@ -473,33 +473,33 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			c9kBo7pt9MJ9QNE7Ynuzxd79aNw=
+			6UhWlwMV/JkbmJVJSC1gRDgiUus=
 			</data>
 			<key>hash2</key>
 			<data>
-			V28lx1VXdvbXmT0FCUYMXaPjAKXC4WyykGVjK6KNGsk=
+			mMlU3h8RXSGahlSQs4KpJSGjSNUj17i7N0VAwWGRV7o=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/OMotionSdk.framework.dSYM/Contents/Resources/Relocations/aarch64/OMotionSdk.yml</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			JYZgw27x23jaNXK5GNhi4Jco2vY=
+			XO4nwodfPDXlOWUEm62p8odrJIA=
 			</data>
 			<key>hash2</key>
 			<data>
-			6f/jibU9KX4QPsmLDmTTt40c0q7oaP6PqHN+nNShk2o=
+			JzQZk0xuCAD3DjZcpfCmiulAWY9Ydk2/8GTYmdP0Mbc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/OMotionSdk.framework.dSYM/Contents/Resources/Relocations/x86_64/OMotionSdk.yml</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			nEwM02s8TowuCchsE3FfwYhpUvQ=
+			UD0KbzETuazO+wuXA9jjtuCth/I=
 			</data>
 			<key>hash2</key>
 			<data>
-			AVAYfabNGoh1Fw220f7XX8GGnDiBHMyqFiX/xNrN4oA=
+			K7gEZMiz4pmek7VL8vEX6yUs55DtkRMph9GUPx56VMo=
 			</data>
 		</dict>
 	</dict>

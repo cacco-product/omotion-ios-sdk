@@ -18,7 +18,7 @@ O-MOTION is a cloud service for detecting and monitoring "unauthorized logins," 
 
 ## Usage
 > [!Note]
-> See also [SDK document](https://docs.o-moti.com/sdk_guide/ios)
+> See also [SDK document](https://www.notion.so/O-Motion-iOS-SDK-2069a2855fb8809cad58d181d3d870d3)
 > 
 > ![Notion Badge](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff&style=flat-square)
 

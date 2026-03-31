@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		8qZCGFdSUuxNBqKTOBUKfHGeeS8=
+		Qd8QR/c2qFqHpkzrJNoFADotoKQ=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		oBvlK670jKZue/Np9oBdljQRp3Y=
+		likQEoNTYqeU8D4JZfGcTwVQ3is=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		eZyINRvTciHaG8zLr61oqbLFG2k=
+		a8TrARBRO7RnsBraTJaPy1Gz40c=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -65,7 +65,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			G7xv9wPQU3jsQj0sKHpIpUobYHyl+t3Jen9EoF6uArE=
+			Y/RR2cyra593gMP6qcL+YvBNTQniRQSv2C6Bw1jBBXw=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -93,7 +93,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iXzWFSSLpEP46mvs/Atq+A51Co/R88+tA2hhWzcrtIM=
+			3lIcto99fxh+K0KdWzEAXwD0EFjB9D9JT7R4OctTKew=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

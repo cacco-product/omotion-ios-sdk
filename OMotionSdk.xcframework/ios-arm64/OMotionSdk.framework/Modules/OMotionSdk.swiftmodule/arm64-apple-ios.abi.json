@@ -1504,63 +1504,49 @@
     {
       "filePath": "\/Users\/runner\/work\/omoti-mobile-sdk-ios\/omoti-mobile-sdk-ios\/OMotionSdk\/OMotionSdk\/Infra\/Local\/DataStorageManager.swift",
       "kind": "StringLiteral",
-      "offset": 363,
+      "offset": 420,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/omoti-mobile-sdk-ios\/omoti-mobile-sdk-ios\/OMotionSdk\/OMotionSdk\/Infra\/Local\/DataStorageManager.swift",
       "kind": "StringLiteral",
-      "offset": 412,
+      "offset": 469,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/omoti-mobile-sdk-ios\/omoti-mobile-sdk-ios\/OMotionSdk\/OMotionSdk\/Infra\/Local\/DataStorageManager.swift",
       "kind": "StringLiteral",
-      "offset": 451,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/omoti-mobile-sdk-ios\/omoti-mobile-sdk-ios\/OMotionSdk\/OMotionSdk\/Infra\/Local\/DataStorageManager.swift",
-      "kind": "BooleanLiteral",
-      "offset": 488,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/omoti-mobile-sdk-ios\/omoti-mobile-sdk-ios\/OMotionSdk\/OMotionSdk\/Infra\/Local\/DataStorageManager.swift",
-      "kind": "BooleanLiteral",
-      "offset": 531,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/omoti-mobile-sdk-ios\/omoti-mobile-sdk-ios\/OMotionSdk\/OMotionSdk\/Infra\/Local\/DataStorageManager.swift",
-      "kind": "StringLiteral",
-      "offset": 613,
+      "offset": 508,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/omoti-mobile-sdk-ios\/omoti-mobile-sdk-ios\/OMotionSdk\/OMotionSdk\/Infra\/Local\/DataStorageManager.swift",
       "kind": "StringLiteral",
-      "offset": 646,
+      "offset": 668,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/omoti-mobile-sdk-ios\/omoti-mobile-sdk-ios\/OMotionSdk\/OMotionSdk\/Infra\/Local\/DataStorageManager.swift",
       "kind": "StringLiteral",
-      "offset": 682,
+      "offset": 701,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/omoti-mobile-sdk-ios\/omoti-mobile-sdk-ios\/OMotionSdk\/OMotionSdk\/Infra\/Local\/DataStorageManager.swift",
       "kind": "StringLiteral",
-      "offset": 724,
+      "offset": 737,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/omoti-mobile-sdk-ios\/omoti-mobile-sdk-ios\/OMotionSdk\/OMotionSdk\/Infra\/Local\/DataStorageManager.swift",
+      "kind": "StringLiteral",
+      "offset": 779,
       "length": 2,
       "value": "\"\""
     }

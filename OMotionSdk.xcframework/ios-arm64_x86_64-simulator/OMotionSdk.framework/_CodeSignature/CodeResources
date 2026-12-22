@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		1KcF5ejLXupQshgseVC6PZ+wVys=
+		1u8aC+2fluWdVOWnlKdUr3KMAfY=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		likQEoNTYqeU8D4JZfGcTwVQ3is=
+		/QdUoSkaN2QscM0IAjAx2ghKO98=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		DWNEeedNF8jZ6B6sr3bcTs1WqKM=
+		qhC+RmpjJk4Ny0XPhdsVFDQVsoQ=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		VbHs5c8Nz0j/0NrLt+79ZAUtWsw=
+		mANAN1rhLPKlHsc+6+mb+Izgdq8=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		DWNEeedNF8jZ6B6sr3bcTs1WqKM=
+		qhC+RmpjJk4Ny0XPhdsVFDQVsoQ=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		SpZwm64ySM6HVZQagk6lc5rFpEI=
+		BggjcQpcCXJD/H+I4rEHuBjueMI=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		likQEoNTYqeU8D4JZfGcTwVQ3is=
+		/QdUoSkaN2QscM0IAjAx2ghKO98=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		1qvTz/+31mZCOdhnqfRJxMPy20M=
+		EapK/ELI+dgUL+h4lEF/zrG37rg=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		M8hLl0fuvsx2PMh5O/eAuMqh/kI=
+		Fv09gNffyin3yr46R7OOslRvTyY=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		1qvTz/+31mZCOdhnqfRJxMPy20M=
+		EapK/ELI+dgUL+h4lEF/zrG37rg=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		3W2KExLxRefW6kXXuIycMKQvBqk=
+		xb57fhzyaCOfYbCBenIoTpuf1/Q=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -85,70 +85,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y/RR2cyra593gMP6qcL+YvBNTQniRQSv2C6Bw1jBBXw=
+			U8s8cyk8QTRJ+QDRhSlaJ4FXsvAWSTMYS3zgHOQKEFs=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			swbZQCOL4My1QOmvbY5XOzphIGVEVEd2YbVYw7PQ1co=
+			1bY7fqH349MyYRfKKeRQjK9ai2ydcYIcv2eyqSEIeXA=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ofba1RdeHmIt1iX3jMhL6sSMDwPzY1WMmVWMhqELW8E=
+			/ScFu28qDY5ZljAiXVBGOqdISw8RdgPr2fYcRSUJu8Y=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			swbZQCOL4My1QOmvbY5XOzphIGVEVEd2YbVYw7PQ1co=
+			1bY7fqH349MyYRfKKeRQjK9ai2ydcYIcv2eyqSEIeXA=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l3z78jAmFWWJIkZW93c0tF7myXohkZk3PRXs7QPkGpA=
+			spF79DJuu8aOL6RNsk+kwCmZxt8onoFYJN+149fnSLg=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y/RR2cyra593gMP6qcL+YvBNTQniRQSv2C6Bw1jBBXw=
+			U8s8cyk8QTRJ+QDRhSlaJ4FXsvAWSTMYS3zgHOQKEFs=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yfYv/Z7+QhWckC0Av0pSxUOMgJ/kqg3xLi+one1xKpE=
+			Bfs/XdY/54YeWfNKI/MKRuaOUq2VWKawxO+49c9Zxyg=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zV3lPTLmHGPxz+hdIkJPAZiKOBU5h2z6uTJtImjDw8Y=
+			51Y3wpzpRovbg8FVuUWGeAMxwFzW6V6r9OQQtFv2Luc=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yfYv/Z7+QhWckC0Av0pSxUOMgJ/kqg3xLi+one1xKpE=
+			Bfs/XdY/54YeWfNKI/MKRuaOUq2VWKawxO+49c9Zxyg=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gRLRjI983dRkwLEabpHyIHvvKT5mLkW+PHFA4BRmeuc=
+			YXghLPlfC1dUje8xILdlIoLhEyXhh+1q1JjSMWMaoX0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

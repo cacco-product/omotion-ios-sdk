@@ -14,27 +14,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Qd8QR/c2qFqHpkzrJNoFADotoKQ=
+		/G3zLfKSdwuZ+Q0E1OCA7F1XzCw=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		likQEoNTYqeU8D4JZfGcTwVQ3is=
+		/QdUoSkaN2QscM0IAjAx2ghKO98=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		NDIwzewNw1D8Mn+tZr/5XZzRrGM=
+		eTl/HSIxapd3ErSO6zzd3AuAZfg=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		nmNWKOPGyNUNZ0YeZkVq5basjQc=
+		zmEucMh0ZjqO6ZVNZ8rFW5FzObM=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		NDIwzewNw1D8Mn+tZr/5XZzRrGM=
+		eTl/HSIxapd3ErSO6zzd3AuAZfg=
 		</data>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		a8TrARBRO7RnsBraTJaPy1Gz40c=
+		5HzwLFgvkKwQMTZe4kgsYV5zZXY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -65,35 +65,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y/RR2cyra593gMP6qcL+YvBNTQniRQSv2C6Bw1jBBXw=
+			U8s8cyk8QTRJ+QDRhSlaJ4FXsvAWSTMYS3zgHOQKEFs=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FOzVmatk+VtFZsoRDQljYgPpeBQNR+y4PpGPVppTERI=
+			XNkT23a+jbkSSgsq3z5xhF4DGnQNEniOrYL/tEPYLbA=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WHaa9ifo9mDmmtCEsZ9OZSycTdLFnojUdHc+uU3AtG4=
+			bIQ3F1VkWlaQz1GVQNTG/vv0PHpFnczW7YLlIG/RONA=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FOzVmatk+VtFZsoRDQljYgPpeBQNR+y4PpGPVppTERI=
+			XNkT23a+jbkSSgsq3z5xhF4DGnQNEniOrYL/tEPYLbA=
 			</data>
 		</dict>
 		<key>Modules/OMotionSdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3lIcto99fxh+K0KdWzEAXwD0EFjB9D9JT7R4OctTKew=
+			PHfITsVrVFG1x/pWzTtf1kNf6MSvx8TM6+OYSr0e4us=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
